@@ -50,7 +50,7 @@ You can also find **Quick capture / 快速记录** in the command palette. To us
 
 ## Latest version and changes
 
-**UNmemos 1.0.19 adds an invitation-gated relationship board:** inspect memo references in the Memos view, annotate graph edges, use nested saved filters, and finally share one save shortcut across every writing surface. Invitation codes are verified offline and the beta stays disabled by default. This version also keeps full-screen mobile editors above the keyboard and native quick-edit toolbar.
+**UNmemos 1.0.28 improves mobile input and caret handling:** mobile tap, drag, focus, and editor-rebuild behavior is more careful about preserving the caret and selection. Long plain-text input from mobile keyboards is inserted directly into the editor, while Obsidian continues to handle rich-text and attachment pastes. Composer button folding, narrow confirmation dialogs, the mobile drawer, and related-card AI integration are also refined.
 
 See the [release history](https://github.com/UNcore-gh/UNmemos/releases) for the published changes and update files. Local work that has not been released is not listed here.
 
@@ -95,7 +95,7 @@ See the [release history](https://github.com/UNcore-gh/UNmemos/releases) for the
 
 ## 最新版本与更新说明
 
-**UNmemos 1.0.19 新增凭邀请码开启的关系白板：** 在 Memos 界面查看卡片引用关系、给连线添加批注、使用多层嵌套筛选，并让所有写入界面共用同一套保存快捷键。邀请码离线验证，内测功能默认关闭。本版也修复手机全屏输入区被软键盘和 Obsidian 快速编辑栏遮挡的问题。
+**UNmemos 1.0.28 改进手机输入和光标处理：** 更谨慎地处理手机点击、拖动、聚焦和编辑器重建，尽量保留光标与选区。手机键盘送入的长段纯文字会直接插入编辑器，富文本和附件仍由 Obsidian 处理。输入框按钮收起顺序、窄屏确认框、手机底部抽屉和关联卡片 AI 接口也有调整。
 
 已发布的变更和更新文件见 [GitHub Releases 更新记录](https://github.com/UNcore-gh/UNmemos/releases)。尚未发布的本地改动不列在这里。
 
